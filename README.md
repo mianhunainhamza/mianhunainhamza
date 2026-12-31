@@ -1,74 +1,31 @@
 <div align="center">
 
-![Profile Banner](https://github.com/mianhunainhamza/mianhunainhamza/assets/105043202/d360fdf4-d13b-47b7-96b0-600d090454a1)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Mian%20Hunain%20Hamza&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Flutter%20Developer&descSize=18&descAlignY=56" width="100%" alt="Mian Hunain Hamza, Flutter Developer" />
 
-# 👋 printf("السلام عليكم");
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=13B9FD&center=true&vCenter=true&width=600&lines=printf(%22%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%22);I+build+and+ship+mobile+apps;Flutter+%7C+Dart+%7C+GetX+%7C+Dio" alt="Typing intro" />
 
-### 🚀 Passionate Flutter Developer | Mobile App Enthusiast
+<br/>
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/mianhunainhamza?logo=twitter&style=for-the-badge&color=1DA1F2)](https://twitter.com/mianhunainhamza)
-[![Profile Views](https://komarev.com/ghpvc/?username=mianhunainhamza&label=Profile%20Views&color=blueviolet&style=for-the-badge)](https://github.com/mianhunainhamza)
-
-</div>
-
----
-
-## 💫 About Me
-
-```ascii
-  ____                  ____                      
- / __ \___  ___ ___    / __/__  __ _____________  
-/ /_/ / _ \/ -_) _ \  _\ \/ _ \/ // / __/ __/ -_) 
-\____/ .__/\__/_//_/ /___/\___/\_,_/_/  \__/\__/  
-   _/_/                  __  __   _               
-  / __/  _____ ______ __/ /_/ /  (_)__  ___ _     
- / _/| |/ / -_) __/ // / __/ _ \/ / _ \/ _ `/ _ _ 
-/___/|___/\__/_/  \_, /\__/_//_/_/_//_/\_, (_|_|_)
-                 /___/                /___/       
-```
-
-<table>
-<tr>
-<td width="50%">
-
-🔭 **Currently Working On**
-- Flutter Development
-- Cross-platform Mobile Apps
-
-🌱 **Currently Learning**
-- Dart Programming
-- Advanced Flutter Techniques
-
-</td>
-<td width="50%">
-
-💬 **Ask Me About**
-- Flutter & Dart
-- Mobile Development
-- UI/UX Design
-
-⚡ **Fun Fact**
-- Just A Professional Beginner 😄
-
-</td>
-</tr>
-</table>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/mianhunainhamza)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19554120/honey)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/mianhunainhamza)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mianhunainhamzaa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=vercel&logoColor=white)](https://mianhunainhamza.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mianhunainhamza@gmail.com)
-
-**📫 Reach me at:** mianhunainhamza@gmail.com
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/mianhunainhamza)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/19554120/honey)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mianhunainhamzaa/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/mianhunainhamza)
 
 </div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Flutter developer who builds and ships cross-platform apps, with a focus on clean structure and polished UI.
+
+- 📱 **Building:** cross-platform apps with Flutter
+- 🧱 **Architecture:** Repository → Controller → View
+- 🌱 **Exploring:** advanced Flutter techniques
+- 💬 **Ask me about:** Flutter, Dart and UI/UX
+- ⚡ **Fun fact:** just a professional beginner 😄
 
 ---
 
@@ -76,44 +33,34 @@
 
 <div align="center">
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+**Mobile**
 
-### Frameworks & Libraries
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,apple" alt="Flutter, Dart, Firebase, Android Studio, Apple" />
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=flat-square)
+![Dio](https://img.shields.io/badge/Dio-0175C2?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 
-### Design Tools
-![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+**Web & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,django,mongodb,js,c" alt="React, Node.js, Django, MongoDB, JavaScript, C" />
+
+**Design & Tools**
+
+<img src="https://skillicons.dev/icons?i=ai,ps,git,github,vscode" alt="Illustrator, Photoshop, Git, GitHub, VS Code" />
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mianhunainhamza&show_icons=true&theme=github_dark&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mianhunainhamza&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=cmake,html" />
 
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mianhunainhamza&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mianhunainhamza&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=cmake,html" alt="Top languages" />
 
-<div align="center">
-  
-[![GitHub Streak](https://streak-stats.demolab.com/?user=mianhunainhamza&theme=dark&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
+<img src="https://streak-stats.demolab.com/?user=mianhunainhamza&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 [![Top Committer Pakistan](https://user-badge.committers.top/pakistan/mianhunainhamza.svg)](https://user-badge.committers.top/pakistan/mianhunainhamza)
 
@@ -121,39 +68,10 @@
 
 ---
 
-## 🏆 Achievements
-
 <div align="center">
 
-[![Top Committer Pakistan](https://user-badge.committers.top/pakistan/mianhunainhamza.svg)](https://user-badge.committers.top/pakistan/mianhunainhamza)
+**⭐ If you like my work, consider starring a repository!**
 
-</div>
-
----
-
-## 🎯 Portfolio
-
-<div align="center">
-
-### 👨‍💻 Check out my projects
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-blueviolet?style=for-the-badge&logo=vercel)](https://mianhunainhamza.vercel.app)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Quote of the Day
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-**"Code is like humor. When you have to explain it, it's bad."** – Cory House
-
----
-
-### Show some ❤️ by starring some repositories!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=100&section=footer" width="100%" alt="" />
 
 </div>
