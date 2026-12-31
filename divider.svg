@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70">
+  <rect width="900" height="70" rx="12" fill="#000"/>
+  <g stroke="#fff" fill="none">
+    <path d="M0 35 Q112 0 225 35 T450 35 T675 35 T900 35 T1125 35 T1350 35 T1575 35 T1800 35" stroke-width="2">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 35 Q112 70 225 35 T450 35 T675 35 T900 35 T1125 35 T1350 35 T1575 35 T1800 35" opacity=".35">
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 15H900M0 55H900" stroke-dasharray="2 28" opacity=".7">
+      <animate attributeName="stroke-dashoffset" from="0" to="300" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cy="35" r="5" fill="#fff">
+    <animate attributeName="cx" values="-10;910" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
