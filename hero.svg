@@ -1,61 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .h { animation: fall linear infinite; fill: #fff; }
+    @keyframes fall { from { transform: translateY(-20px); opacity: 1; } to { transform: translateY(260px); opacity: 0; } }
+    .g { animation: run 3s cubic-bezier(.6,0,1,.6) infinite; stroke: #fff; }
+    @keyframes run { from { transform: translateY(0); opacity: 0; } to { transform: translateY(170px); opacity: .7; } }
+  </style>
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="300" spreadMethod="reflect">
-      <stop offset="0" stop-color="#54C5F8"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="5s" repeatCount="indefinite"/>
+    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="0" x2="250" spreadMethod="reflect">
+      <stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#555"/><stop offset="1" stop-color="#fff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
+    <clipPath id="c"><rect width="900" height="420" rx="24"/></clipPath>
   </defs>
-  <rect width="900" height="400" rx="24" fill="#070B14"/>
+  <g clip-path="url(#c)">
+    <rect width="900" height="420" fill="#000"/>
+    <circle class="h" cx="70" cy="20" r="2" style="animation-duration:4s"/>
+    <circle class="h" cx="180" cy="0" r="1" style="animation-duration:6s"/>
+    <circle class="h" cx="300" cy="10" r="1.5" style="animation-duration:5s"/>
+    <circle class="h" cx="520" cy="0" r="1" style="animation-duration:3.5s"/>
+    <circle class="h" cx="660" cy="30" r="2" style="animation-duration:5.5s"/>
+    <circle class="h" cx="790" cy="0" r="1.5" style="animation-duration:4.5s"/>
+    <circle class="h" cx="860" cy="40" r="1" style="animation-duration:7s"/>
 
-  <g fill="#fff">
-    <circle cx="60" cy="50" r="1.5"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="240" cy="90" r="2"><animate attributeName="opacity" values="0;1;0" dur="3.1s" repeatCount="indefinite"/></circle>
-    <circle cx="430" cy="40" r="1.5"><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="500" cy="340" r="2"><animate attributeName="opacity" values="0;1;0" dur="3.7s" repeatCount="indefinite"/></circle>
-    <circle cx="150" cy="360" r="1.5"><animate attributeName="opacity" values="0;1;0" dur="2.3s" repeatCount="indefinite"/></circle>
-    <circle cx="860" cy="30" r="2"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></circle>
-  </g>
+    <path stroke="#fff" opacity=".25" d="M450 250L-500 420M450 250L-200 420M450 250L100 420M450 250L330 420M450 250L570 420M450 250L800 420M450 250L1100 420M450 250L1400 420M0 250H900"/>
+    <line class="g" x1="0" y1="250" x2="900" y2="250"/>
+    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-.6s"/>
+    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-1.2s"/>
+    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-1.8s"/>
+    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-2.4s"/>
 
-  <text x="48" y="140" fill="#8B949E" font-size="20">Hello, I'm</text>
-  <text x="45" y="200" fill="url(#g)" font-size="52" font-weight="800">HUNAIN HAMZA</text>
-  <text x="48" y="240" fill="#E6EDF3" font-size="22">Flutter Developer</text>
-  <rect x="48" y="258" height="4" rx="2" fill="url(#g)"><animate attributeName="width" values="40;380;40" dur="4s" repeatCount="indefinite"/></rect>
-  <text x="48" y="300" fill="#8B949E" font-size="17">I design, build and ship mobile apps.</text>
+    <g fill="none" stroke="#fff" opacity=".35">
+      <ellipse cx="450" cy="140" rx="330" ry="100" stroke-dasharray="3 14"><animate attributeName="stroke-dashoffset" from="0" to="170" dur="6s" repeatCount="indefinite"/></ellipse>
+      <ellipse cx="450" cy="140" rx="390" ry="125" stroke-dasharray="40 30"><animate attributeName="stroke-dashoffset" from="140" to="0" dur="5s" repeatCount="indefinite"/></ellipse>
+    </g>
 
-  <circle cx="690" cy="200" r="145" fill="none" stroke="url(#g)" stroke-dasharray="4 10" opacity=".7"/>
+    <g text-anchor="middle">
+      <text x="450" y="145" fill="url(#s)" font-size="70" font-weight="900" letter-spacing="4">HUNAIN HAMZA</text>
+      <text x="450" y="188" fill="#fff" font-size="18" letter-spacing="10">FLUTTER DEVELOPER</text>
+      <text x="450" y="222" fill="#999" font-size="14">DESIGN • BUILD • SHIP</text>
+    </g>
 
-  <rect x="635" y="90" width="110" height="220" rx="22" fill="#111827" stroke="url(#g)" stroke-width="3"/>
-  <rect x="670" y="100" width="40" height="7" rx="3" fill="#070B14"/>
-  <g>
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.28;.34;.94;1" dur="9s" repeatCount="indefinite"/>
-    <rect x="647" y="122" width="86" height="60" rx="10" fill="#02569B"/>
-    <rect x="647" y="192" width="86" height="14" rx="7" fill="#374151"/>
-    <rect x="647" y="214" width="60" height="14" rx="7" fill="#374151"/>
-    <rect x="647" y="265" width="86" height="28" rx="14" fill="#54C5F8"/>
-  </g>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.28;.34;.61;.67;1" dur="9s" repeatCount="indefinite"/>
-    <rect x="647" y="122" width="40" height="50" rx="10" fill="#A78BFA"/>
-    <rect x="693" y="122" width="40" height="50" rx="10" fill="#F472B6"/>
-    <rect x="647" y="180" width="40" height="50" rx="10" fill="#54C5F8"/>
-    <rect x="693" y="180" width="40" height="50" rx="10" fill="#34D399"/>
-  </g>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.61;.67;.94;1" dur="9s" repeatCount="indefinite"/>
-    <circle cx="690" cy="180" r="36" fill="none" stroke="#34D399" stroke-width="8"/>
-    <path d="M674 180 l12 12 l22 -24" fill="none" stroke="#34D399" stroke-width="7"/>
-    <text x="690" y="250" fill="#fff" font-size="16" text-anchor="middle">Shipped!</text>
-  </g>
-
-  <g>
-    <animateTransform attributeName="transform" type="rotate" from="0 690 200" to="360 690 200" dur="20s" repeatCount="indefinite"/>
-    <g transform="translate(690 55)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/>
-      <rect x="-34" y="-15" width="68" height="30" rx="15" fill="#02569B"/><text y="5" fill="#fff" font-size="14" text-anchor="middle">Flutter</text></g></g>
-    <g transform="translate(835 200)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/>
-      <rect x="-30" y="-15" width="60" height="30" rx="15" fill="#0175C2"/><text y="5" fill="#fff" font-size="14" text-anchor="middle">Dart</text></g></g>
-    <g transform="translate(690 345)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/>
-      <rect x="-30" y="-15" width="60" height="30" rx="15" fill="#7C3AED"/><text y="5" fill="#fff" font-size="14" text-anchor="middle">GetX</text></g></g>
-    <g transform="translate(545 200)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="20s" repeatCount="indefinite"/>
-      <rect x="-30" y="-15" width="60" height="30" rx="15" fill="#DB2777"/><text y="5" fill="#fff" font-size="14" text-anchor="middle">Dio</text></g></g>
+    <rect y="0" width="60" height="420" fill="#fff" opacity=".07"><animate attributeName="x" values="-100;1000" dur="5s" repeatCount="indefinite"/></rect>
   </g>
 </svg>
