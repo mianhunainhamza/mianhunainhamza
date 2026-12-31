@@ -1,45 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Arial, sans-serif">
-  <style>
-    .h { animation: fall linear infinite; fill: #fff; }
-    @keyframes fall { from { transform: translateY(-20px); opacity: 1; } to { transform: translateY(260px); opacity: 0; } }
-    .g { animation: run 3s cubic-bezier(.6,0,1,.6) infinite; stroke: #fff; }
-    @keyframes run { from { transform: translateY(0); opacity: 0; } to { transform: translateY(170px); opacity: .7; } }
-  </style>
-  <defs>
-    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="0" x2="250" spreadMethod="reflect">
-      <stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#555"/><stop offset="1" stop-color="#fff"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
-    <clipPath id="c"><rect width="900" height="420" rx="24"/></clipPath>
-  </defs>
-  <g clip-path="url(#c)">
-    <rect width="900" height="420" fill="#000"/>
-    <circle class="h" cx="70" cy="20" r="2" style="animation-duration:4s"/>
-    <circle class="h" cx="180" cy="0" r="1" style="animation-duration:6s"/>
-    <circle class="h" cx="300" cy="10" r="1.5" style="animation-duration:5s"/>
-    <circle class="h" cx="520" cy="0" r="1" style="animation-duration:3.5s"/>
-    <circle class="h" cx="660" cy="30" r="2" style="animation-duration:5.5s"/>
-    <circle class="h" cx="790" cy="0" r="1.5" style="animation-duration:4.5s"/>
-    <circle class="h" cx="860" cy="40" r="1" style="animation-duration:7s"/>
-
-    <path stroke="#fff" opacity=".25" d="M450 250L-500 420M450 250L-200 420M450 250L100 420M450 250L330 420M450 250L570 420M450 250L800 420M450 250L1100 420M450 250L1400 420M0 250H900"/>
-    <line class="g" x1="0" y1="250" x2="900" y2="250"/>
-    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-.6s"/>
-    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-1.2s"/>
-    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-1.8s"/>
-    <line class="g" x1="0" y1="250" x2="900" y2="250" style="animation-delay:-2.4s"/>
-
-    <g fill="none" stroke="#fff" opacity=".35">
-      <ellipse cx="450" cy="140" rx="330" ry="100" stroke-dasharray="3 14"><animate attributeName="stroke-dashoffset" from="0" to="170" dur="6s" repeatCount="indefinite"/></ellipse>
-      <ellipse cx="450" cy="140" rx="390" ry="125" stroke-dasharray="40 30"><animate attributeName="stroke-dashoffset" from="140" to="0" dur="5s" repeatCount="indefinite"/></ellipse>
-    </g>
-
-    <g text-anchor="middle">
-      <text x="450" y="145" fill="url(#s)" font-size="70" font-weight="900" letter-spacing="4">HUNAIN HAMZA</text>
-      <text x="450" y="188" fill="#fff" font-size="18" letter-spacing="10">FLUTTER DEVELOPER</text>
-      <text x="450" y="222" fill="#999" font-size="14">DESIGN • BUILD • SHIP</text>
-    </g>
-
-    <rect y="0" width="60" height="420" fill="#fff" opacity=".07"><animate attributeName="x" values="-100;1000" dur="5s" repeatCount="indefinite"/></rect>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70">
+  <rect width="900" height="70" rx="12" fill="#000"/>
+  <g stroke="#fff" fill="none">
+    <path d="M0 35 Q112 0 225 35 T450 35 T675 35 T900 35 T1125 35 T1350 35 T1575 35 T1800 35" stroke-width="2">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 35 Q112 70 225 35 T450 35 T675 35 T900 35 T1125 35 T1350 35 T1575 35 T1800 35" opacity=".35">
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 15H900M0 55H900" stroke-dasharray="2 28" opacity=".7">
+      <animate attributeName="stroke-dashoffset" from="0" to="300" dur="6s" repeatCount="indefinite"/>
+    </path>
   </g>
+  <circle cy="35" r="5" fill="#fff">
+    <animate attributeName="cx" values="-10;910" dur="4s" repeatCount="indefinite"/>
+  </circle>
 </svg>
