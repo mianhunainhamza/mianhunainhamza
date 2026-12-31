@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="220" rx="20" fill="#070B14"/>
+  <circle cx="760" cy="55" r="26" fill="#F5D0FE"><animate attributeName="r" values="24;29;24" dur="4s" repeatCount="indefinite"/></circle>
+
+  <defs>
+    <path id="far" d="M0 220V140H80V100H150V150H260V80H330V130H450V95H540V145H650V70H720V135H820V110H900V220Z"/>
+    <path id="mid" d="M0 220V170H60V130H130V180H220V145H300V185H410V125H470V175H590V140H680V180H780V150H840V170H900V220Z"/>
+    <path id="near" d="M0 220V195Q112 165 225 195T450 195T675 195T900 195V220Z"/>
+  </defs>
+
+  <g fill="#1E1B4B"><animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="40s" repeatCount="indefinite"/><use href="#far"/><use href="#far" x="900"/></g>
+  <g fill="#312E81"><animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="22s" repeatCount="indefinite"/><use href="#mid"/><use href="#mid" x="900"/></g>
+  <g fill="#02569B"><animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="9s" repeatCount="indefinite"/><use href="#near"/><use href="#near" x="900"/></g>
+
+  <g text-anchor="middle">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/>
+    <text x="450" y="65" fill="#fff" font-size="34" font-weight="800">10+ APPS SHIPPED</text>
+    <text x="450" y="95" fill="#54C5F8" font-size="16">Play Store • App Store</text>
+  </g>
+</svg>
